@@ -133,6 +133,7 @@ import UIKit
                 let requiresCompatibility: Bool = Bundle.main.object(forInfoDictionaryKey: "UIDesignRequiresCompatibility") as? Bool ?? false
                 if #available(iOS 26.0, *), !requiresCompatibility {
                     privateDoneBarButton?.style = .plain
+                    privateDoneBarButton?.hidesSharedBackground = true
                 }
 #endif
             }

@@ -81,6 +81,7 @@ import UIKit
                 let requiresCompatibility: Bool = Bundle.main.object(forInfoDictionaryKey: "UIDesignRequiresCompatibility") as? Bool ?? false
                 if #available(iOS 26.0, *), !requiresCompatibility {
                     newBarButtonItem.style = .plain
+                    newBarButtonItem.hidesSharedBackground = true
                 }
 #endif
             } else if let image: UIImage = image {

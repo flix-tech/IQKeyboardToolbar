@@ -33,7 +33,7 @@ import UIKit
 #if compiler(>=6.2) // Xcode 26
         let requiresCompatibility: Bool = Bundle.main.object(forInfoDictionaryKey: "UIDesignRequiresCompatibility") as? Bool ?? false
         if #available(iOS 26.0, *), !requiresCompatibility {
-            barButton.hidesSharedBackground = false
+            barButton.hidesSharedBackground = true
         }
 #endif
         return barButton
